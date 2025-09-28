@@ -8,58 +8,68 @@ const Achievements = () => {
   const achievements = [
     {
       icon: Trophy,
-      title: 'AWS Certified Developer',
-      issuer: 'Amazon Web Services',
-      date: '2023',
-      description: 'Professional level certification for developing applications on AWS',
+      title: 'IT Tech Master ',
+      issuer: 'Seshadripuram College',
+      date: '2025',
+      description: 'Runner-up in inter-college tech competition, showcasing problem-solving skills.',
       color: 'primary',
       badge: 'https://images.unsplash.com/photo-1569605803663-e12352e5a3e9?w=100&h=100&fit=crop&crop=center'
     },
     {
       icon: Star,
-      title: 'React Advanced Certification',
-      issuer: 'Meta',
-      date: '2023',
-      description: 'Advanced React patterns and performance optimization',
+      title: 'Google Cloud Cybersecurity Certification',
+      issuer: 'Google Cloud',
+      date: '2025',
+      description: 'Expertise in cloud security best practices and protocols,And securing cloud infrastructures.',
       color: 'accent',
       badge: 'https://images.unsplash.com/photo-1555066931-4365d14bab8c?w=100&h=100&fit=crop&crop=center'
     },
     {
       icon: Medal,
-      title: 'Best Innovation Award',
-      issuer: 'TechCorp Solutions',
-      date: '2022',
-      description: 'Recognition for developing groundbreaking UI component library',
+      title: 'Prompt Design in Vertex AI',
+      issuer: 'Google Cloud',
+      date: '2025',
+      description: 'Proficiency in designing effective prompts for AI models using Vertex AI.',
       color: 'accent-secondary',
       badge: 'https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=100&h=100&fit=crop&crop=center'
     },
     {
       icon: Zap,
-      title: 'Google Cloud Professional',
-      issuer: 'Google Cloud',
-      date: '2022',
-      description: 'Cloud architecture and development expertise',
+      title: 'Azure AI NLP Solutions',
+      issuer: 'Microsoft Azure',
+      date: '2024',
+      description: 'Skilled in implementing NLP solutions using Azure AI services.',
       color: 'primary',
       badge: 'https://images.unsplash.com/photo-1559526324-4b87b5e36e44?w=100&h=100&fit=crop&crop=center'
     },
     {
-      icon: Users,
-      title: 'Team Leadership Excellence',
-      issuer: 'Digital Innovations Inc',
-      date: '2021',
-      description: 'Outstanding leadership in managing cross-functional teams',
+      icon: Target,
+      title: 'IBM Cloud Essentials V3',
+      issuer: 'IBM',
+      date: '2024',
+      description: 'Fundamental knowledge of IBM Cloud services and architecture.',
+      color: 'primary',
+      badge: 'https://images.unsplash.com/photo-1556075798-4825dfaaf498?w=100&h=100&fit=crop&crop=center'
+    },
+    {
+      icon: Zap,
+      title: 'Project Management Fundamentals of NexGen',
+      issuer: 'Computer Society of India',
+      date: '2023',
+      description: 'Understanding of project management principles and practices.',
       color: 'accent',
       badge: 'https://images.unsplash.com/photo-1552664730-d307ca884978?w=100&h=100&fit=crop&crop=center'
     },
     {
-      icon: Target,
-      title: 'Open Source Contributor',
-      issuer: 'GitHub',
-      date: '2020-Present',
-      description: 'Active contributor to major open source projects',
-      color: 'primary',
-      badge: 'https://images.unsplash.com/photo-1556075798-4825dfaaf498?w=100&h=100&fit=crop&crop=center'
+      icon: Users,
+      title: 'National IP Awareness Mission',
+      issuer: 'Government of India',
+      date: '2022',
+      description: 'Completed training on intellectual property rights and their importance in innovation.',
+      color: 'accent',
+      badge: 'https://images.unsplash.com/photo-1552664730-d307ca884978?w=100&h=100&fit=crop&crop=center'
     }
+    
   ];
 
   const getColorClasses = (color: string) => {
@@ -142,9 +152,9 @@ const Achievements = () => {
         <div className="mt-16 grid grid-cols-2 md:grid-cols-4 gap-6">
           {[
             { value: '6+', label: 'Certifications' },
-            { value: '50+', label: 'Projects Completed' },
-            { value: '25+', label: 'Happy Clients' },
-            { value: '3', label: 'Awards Won' }
+            { value: '15+', label: 'Projects Completed' },
+            { value: '20+', label: 'Happy Clients' },
+            { value: '8+', label: 'Awards Won' }
           ].map((stat, index) => (
             <div 
               key={index}

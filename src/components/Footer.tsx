@@ -2,9 +2,9 @@ import { Github, Linkedin, Mail, Heart } from 'lucide-react';
 
 const Footer = () => {
   const socialLinks = [
-    { icon: Github, href: '#', label: 'GitHub' },
-    { icon: Linkedin, href: '#', label: 'LinkedIn' },
-    { icon: Mail, href: 'mailto:hello@portfolio.com', label: 'Email' },
+    { icon: Github, href: 'https://github.com/KarthikB6360', label: 'GitHub' },
+    { icon: Linkedin, href: 'https://www.linkedin.com/in/karthikbo1/', label: 'LinkedIn' },
+    { icon: Mail, href: 'mailto:Karthikvbamacros@gmail.com', label: 'Email' },
   ];
 
   return (
@@ -12,7 +12,7 @@ const Footer = () => {
       <div className="container mx-auto px-6">
         <div className="flex flex-col md:flex-row items-center justify-between">
           <div className="mb-6 md:mb-0">
-            <h3 className="text-2xl font-bold text-gradient mb-2">Portfolio</h3>
+            <h3 className="text-2xl font-bold text-gradient mb-2">Karthik</h3>
             <p className="text-secondary-foreground/80">
               Creating exceptional digital experiences
             </p>
@@ -34,7 +34,7 @@ const Footer = () => {
 
         <div className="border-t border-secondary-foreground/20 mt-8 pt-8 text-center">
           <p className="text-secondary-foreground/60 flex items-center justify-center gap-1">
-            Made with <Heart className="h-4 w-4 text-red-500 animate-pulse" /> by Portfolio
+            Made with <Heart className="h-4 w-4 text-red-500 animate-pulse" /> by Karthik B
           </p>
         </div>
       </div>

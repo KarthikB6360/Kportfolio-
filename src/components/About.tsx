@@ -1,16 +1,16 @@
-import { Award, Code, Coffee, Users } from 'lucide-react';
+import { Award, Code, Coffee, Hand, Users } from 'lucide-react';
 import { Card, CardContent } from '@/components/ui/card';
 import { useIntersectionObserver } from '@/hooks/useIntersectionObserver';
-import profileImage from '@/assets/profile-avatar.jpg';
+import profileImage from '@/assets/profile.jpg';
 
 const About = () => {
   const { elementRef, isVisible } = useIntersectionObserver({ threshold: 0.2 });
 
   const stats = [
-    { icon: Code, label: 'Projects Completed', value: '50+' },
-    { icon: Users, label: 'Happy Clients', value: '25+' },
+    { icon: Code, label: 'Projects Completed', value: '15+' },
+    { icon: Users, label: 'Happy Clients', value: '20+' },
     { icon: Award, label: 'Awards Won', value: '8' },
-    { icon: Coffee, label: 'Cups of Coffee', value: '1000+' },
+    { icon: Hand, label: 'Dedication', value: '100+' },
   ];
 
   return (
@@ -24,14 +24,17 @@ const About = () => {
             <h2 className="text-4xl md:text-5xl font-bold mb-6 text-foreground">
               About Me
             </h2>
-            <p className="text-lg text-muted-foreground mb-6 leading-relaxed">
-              I'm a passionate full-stack developer with over 5 years of experience creating 
-              digital solutions that make a difference. I specialize in modern web technologies 
-              and have a keen eye for design and user experience.
+            <p className="text-lg text-muted-foreground mb-6 leading-relaxed text-justify">
+              I’m Karthik B, a passionate Python developer and MCA student at Cambridge Institute of Technology, Bangalore. 
+              I build scalable applications with clean, efficient code and love integrating AI-powered features to create 
+              intuitive user experiences. Beyond coding, I enjoy mentoring, creative problem-solving, and contributing to 
+              tech communities. I thrive on innovation, collaboration, and delivering projects that make an impact.
             </p>
-            <p className="text-lg text-muted-foreground mb-8 leading-relaxed">
-              When I'm not coding, you'll find me exploring new technologies, contributing to 
-              open-source projects, or mentoring aspiring developers in the community.
+            <p className="text-lg text-muted-foreground mb-8 leading-relaxed text-justify">
+              With experience in Python, web development, data analysis, and automation, I turn complex problems 
+              into elegant, maintainable solutions. I enjoy learning new technologies, participating in hackathons,
+               and taking on challenges that push me to innovate and grow—both as a developer and as a contributor 
+               to the tech community.
             </p>
             
             {/* Stats Grid */}
@@ -57,7 +60,7 @@ const About = () => {
               <img 
                 src={profileImage} 
                 alt="Profile" 
-                className="relative w-80 h-80 rounded-full object-cover mx-auto shadow-glow"
+                className="relative w-80 h-90 rounded-full object-cover mx-auto shadow-glow"
               />
             </div>
           </div>

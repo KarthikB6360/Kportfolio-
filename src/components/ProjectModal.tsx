@@ -38,7 +38,7 @@ const ProjectModal = ({ project, isOpen, onClose }: ProjectModalProps) => {
             className="absolute right-0 top-0 hover:bg-destructive/10 hover:text-destructive"
             onClick={onClose}
           >
-            <X className="h-4 w-4" />
+            {/* <X className="h-4 w-4" /> */}
           </Button>
           <DialogTitle className="text-2xl font-bold text-foreground pr-8">
             {project.title}
@@ -65,12 +65,13 @@ const ProjectModal = ({ project, isOpen, onClose }: ProjectModalProps) => {
               <div className="flex gap-2">
                 <Button size="sm" variant="secondary" className="bg-white/20 hover:bg-white/30 text-white border-white/30">
                   <Github className="h-4 w-4 mr-2" />
-                  Code
+                  <a href='https://github.com/KarthikB6360'>
+                  Code</a>
                 </Button>
-                <Button size="sm" variant="secondary" className="bg-white/20 hover:bg-white/30 text-white border-white/30">
+                {/* <Button size="sm" variant="secondary" className="bg-white/20 hover:bg-white/30 text-white border-white/30">
                   <ExternalLink className="h-4 w-4 mr-2" />
                   Live Demo
-                </Button>
+                </Button> */}
               </div>
             </div>
           </div>

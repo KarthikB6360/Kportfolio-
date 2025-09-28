@@ -14,14 +14,14 @@ const Skills = () => {
   const skillCategories = [
     {
       icon: Code2,
-      title: 'Frontend Development',
-      skills: ['React', 'TypeScript', 'Next.js', 'Tailwind CSS'],
+      title: 'Frontend Web Technologies',
+      skills: ['HTML5', 'JavaScript', 'CSS3', 'WebGL','React'],
       description: 'Building responsive, interactive user interfaces with modern frameworks',
     },
     {
       icon: Database,
       title: 'Backend Development',
-      skills: ['Node.js', 'Python', 'PostgreSQL', 'MongoDB'],
+      skills: ['SQL', 'Python', 'Django', 'MongoDB'],
       description: 'Scalable server-side applications and database architecture',
     },
     {
@@ -33,14 +33,14 @@ const Skills = () => {
     {
       icon: Smartphone,
       title: 'Mobile Development',
-      skills: ['React Native', 'Flutter', 'iOS', 'Android'],
+      skills: ['Java', 'Kotlin', 'Android'],
       description: 'Cross-platform mobile applications with native performance',
     },
     {
       icon: Globe,
-      title: 'Web Technologies',
-      skills: ['HTML5', 'CSS3', 'JavaScript', 'WebGL'],
-      description: 'Modern web standards and cutting-edge browser technologies',
+      title: 'Data Science & AI',
+      skills: ['Python', 'Machine Learning', 'Data Visualization', 'Pandas', 'NumPy'],
+      description: 'Smart data-driven solutions and predictive modeling',
     },
     {
       icon: GitBranch,

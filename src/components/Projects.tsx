@@ -14,14 +14,14 @@ const Projects = () => {
   const projects = [
     {
       title: 'E-Commerce Platform',
-      description: 'A full-stack e-commerce solution with React, Node.js, and Stripe integration. Features include real-time inventory management, secure payments, and responsive design.',
+      description: 'A full-stack e-commerce solution with HTML, CSS,JS,Python and Django integration. Features include real-time inventory management, secure payments, and responsive design.',
       longDescription: 'Built a comprehensive e-commerce platform from scratch with advanced features including real-time inventory tracking, secure payment processing, user authentication, and administrative dashboard. The platform handles thousands of transactions daily and provides a seamless shopping experience across all devices.',
-      image: 'https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80',
-      technologies: ['React', 'Node.js', 'MongoDB', 'Stripe', 'Redis', 'AWS'],
+      image: 'https://s3-alpha.figma.com/hub/file/3680221974/75eb9966-3b00-4202-ab1d-6efd62972ffb-cover.png',
+      technologies: ['HTML', 'CSS', 'JavaScript', 'Python',  'Django'],
       featured: true,
       category: 'Full Stack',
-      duration: '6 months',
-      team: '4 developers',
+      duration: '5 months',
+      team: '1 developers',
       role: 'Lead Developer',
       challenges: [
         'Implementing real-time inventory synchronization across multiple warehouses',
@@ -31,24 +31,23 @@ const Projects = () => {
       outcomes: [
         'Achieved 99.9% uptime during peak traffic',
         'Reduced page load times by 60%',
-        'Processed $2M+ in transactions in first year'
       ],
       gallery: [
-        'https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?w=400&h=300&fit=crop',
-        'https://images.unsplash.com/photo-1563013544-824ae1b704d3?w=400&h=300&fit=crop',
+        'https://th.bing.com/th/id/R.e610736880e6ef4f91b78d91c65c9357?rik=ggBY5gYmIrxvSg&riu=http%3a%2f%2femmamcintyrephotography.com%2fwp-content%2fuploads%2f2018%2f07%2fecommerce-website-template-homepage.jpg&ehk=6JuIXjRppQSfkrb3wSCiz9IwGaAC5AmxDYWT7XWUH3w%3d&risl=&pid=ImgRaw&r=0',
+        'https://tse2.mm.bing.net/th/id/OIP.Rm69_GjCcBRjbDs6_bM2_wHaF1?pid=ImgDet&w=474&h=373&rs=1&o=7&rm=3',
         'https://images.unsplash.com/photo-1556742111-a301076d9d18?w=400&h=300&fit=crop'
       ]
     },
     {
-      title: 'AI Chat Application',
-      description: 'Real-time chat application powered by AI with natural language processing capabilities, message encryption, and multi-platform support.',
-      longDescription: 'Developed an intelligent chat application that leverages advanced AI models for natural language understanding and response generation. Features include end-to-end encryption, real-time messaging, and cross-platform compatibility.',
-      image: 'https://images.unsplash.com/photo-1677442136019-21780ecad995?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80',
-      technologies: ['Next.js', 'OpenAI', 'WebSocket', 'PostgreSQL', 'Prisma', 'Docker'],
+      title: 'Multimodel AI ChatBot',
+      description: 'A real-time chat application powered by AI, featuring natural language understanding, multimodal input/output, and secure message encryption. The system supports multiple platforms, enabling seamless interaction across devices, and leverages advanced AI algorithms to provide intelligent, context-aware responses.',
+      longDescription: 'Developed a cutting-edge AI-powered chat application that integrates natural language processing and multimodal capabilities, allowing users to interact through text, voice, and images. The chatbot utilizes advanced machine learning models to understand context and provide accurate, relevant responses. The application is built with a focus on security, implementing end-to-end encryption for all messages. It supports cross-platform functionality, ensuring a consistent user experience on web and mobile devices.',
+      image: 'https://img.freepik.com/premium-photo/chatbot-robot-communicate-technology-intelligent-digital-help-assistance-online-concept_761841-663.jpg',
+      technologies: ['Python','Gemini API','LLMs','VectorDB',],
       featured: true,
       category: 'AI/ML',
       duration: '4 months',
-      team: '3 developers',
+      team: '2 developers',
       role: 'AI Integration Lead',
       challenges: [
         'Implementing real-time AI response generation with low latency',
@@ -62,25 +61,85 @@ const Projects = () => {
       ]
     },
     {
-      title: 'Portfolio Website',
-      description: 'A stunning portfolio website with smooth animations, dark mode support, and optimized performance. Built with modern web technologies.',
-      image: 'https://images.unsplash.com/photo-1467232004584-a241de8bcf5d?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80',
-      technologies: ['React', 'TypeScript', 'Tailwind CSS', 'Framer Motion'],
-      featured: false,
-      category: 'Frontend',
-      duration: '2 months',
-      team: 'Solo project',
-      role: 'Full Stack Developer'
+      title: 'AI-Stock Predictor',
+      description: 'An AI-driven stock market prediction tool that analyzes historical data and market trends to provide investment insights. Built with Python, TensorFlow, and Flask, the application features a user-friendly interface and real-time data visualization.',
+      longDescription: 'An AI-driven stock market prediction tool that leverages machine learning algorithms to analyze historical stock data and market trends. The application provides users with actionable investment insights through a user-friendly interface built with Flask. Real-time data visualization is implemented using D3.js, allowing users to easily interpret complex data patterns. The backend is powered by TensorFlow, enabling advanced predictive analytics and model training.',
+      image: 'https://www.damcogroup.com/wp-content/uploads/2023/10/stock-market-prediction-using-ai.jpg',
+      technologies: ['HTML','CSS','JS','Python', 'Django'],
+      featured: true,
+      category: 'AI/ML',
+      duration: '6 months',
+      team: '1 developers',
+      role: 'AI Integration Lead',
+      challenges: [
+        'Tuning machine learning models for accurate stock predictions',
+        'An alyzing large datasets efficiently',
+        'Tegrating real-time data feeds'
+      ],
+      outcomes: [
+        'Achieved 85% prediction accuracy',
+        'Trained models on 500+ data points',
+        'Supported real-time data updates'
+      ]
     },
     {
-      title: 'Task Management App',
-      description: 'Collaborative task management application with real-time updates, team collaboration features, and productivity analytics.',
-      image: 'https://images.unsplash.com/photo-1611224923853-80b023f02d71?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80',
-      technologies: ['Vue.js', 'Firebase', 'Chart.js', 'PWA'],
+      title: 'NPTEL Verifier',
+      description: 'An NPTEL certificate verification tool that uses OCR and AI to extract and validate certificate details. Built with Python, Flask, and Tesseract OCR, the application provides a simple interface for users to upload and verify their certificates.',
+      longDescription: 'The NPTEL Verifier is an innovative tool designed to streamline the verification of NPTEL certificates using Optical Character Recognition (OCR) and Artificial Intelligence (AI). The application allows users to upload images of their NPTEL certificates, which are then processed using Tesseract OCR to extract relevant details such as name, course, and completion date. The extracted data is validated against a database of issued certificates to ensure authenticity. Built with Python and Flask, the application features a user-friendly interface that simplifies the verification process for both individuals and organizations.',
+      image: 'https://nanonets.com/blog/content/images/2022/06/shutterstock_1785042593.jpg',
+      technologies: ['Python','Gemini API','OCR','LLMs'],
+      featured: true,
+      category: 'AI/ML',
+      duration: '2 months',
+      team: '1 developers',
+      role: 'AI Integration Lead',
+      challenges: [
+        'The verification accuracy of OCR on diverse certificate formats',
+        'The integration of AI for enhanced data extraction',
+        'Api rate limits and response times'
+      ],
+      outcomes: [
+        'Over 90% verification accuracy',
+        'Processed 100+ certificates',
+        'OCR accuracy improved by 78%'
+      ]
+    },
+    {
+      title: 'Magazine Website',
+      livedemo: 'https://karthikb6360.github.io/Mymagazine/',
+      description: 'A magazine website built with React and Tailwind CSS, featuring a modern design, responsive layout, and interactive elements. The site includes sections for articles, interviews, and multimedia content.',
+      image: 'https://d3vpszern3jgjo.cloudfront.net/wp-content/uploads/2021/11/Your-magazine-website.jpg',
+      technologies: ['HTML', 'CSS', 'JavaScript'],
       featured: false,
       category: 'Frontend',
-      duration: '3 months',
-      team: '2 developers',
+      duration: '1 months',
+      team: 'Solo project',
+      role: 'Frontend Developer'
+      
+      
+    },
+    {
+      title: 'Pizza Pie',
+      livedemo: '',
+      description: 'A Pizza ordering web application developed using HTML,CSS.., The app features a user-friendly interface, real-time order tracking, and secure payment integration.',
+      image: 'https://cdn.dribbble.com/users/10559796/screenshots/20420646/media/446d0ff6c36838bde7be7f3a189615ed.png?resize=400x0',
+      technologies: ['HTML', 'CSS', 'JavaScript', 'React'],
+      featured: false,
+      category: 'Frontend',
+      duration: '5 days',
+      team: '1 developers',
+      role: 'Frontend Lead'
+    },
+    {
+      title: 'Food Network',
+      livedemo: '',
+      description: 'A food order website built with HTML,CSS and JavaScript. The site features a modern design, responsive layout, and interactive elements. The site includes sections for recipes, reviews, and multimedia content.',
+      image: 'https://user-images.githubusercontent.com/92647313/143269712-70a96ef3-38d8-46f9-b361-8eb2e07a8c94.png',
+      technologies: ['HTML', 'CSS', 'JavaScript'],
+      featured: false,
+      category: 'Frontend',
+      duration: '3 days',
+      team: '1 developers',
       role: 'Frontend Lead'
     },
   ];
@@ -100,8 +159,8 @@ const Projects = () => {
           <h2 className="text-4xl md:text-6xl font-bold mb-6 text-foreground text-glow">
             Featured <span className="text-gradient">Projects</span>
           </h2>
-          <p className="text-lg text-muted-foreground max-w-2xl mx-auto">
-            A showcase of my recent work and creative solutions that push the boundaries of web development
+          <p className="text-lg text-muted-foreground max-w-6xl mx-auto text-justify">
+            A curated collection of my recent work, demonstrating innovative solutions, technical expertise, and creative problem-solving. These projects highlight my ability to build scalable applications, intuitive interfaces, and AI-integrated features, showcasing both technical skill and practical impact.
           </p>
         </div>
 
@@ -280,12 +339,12 @@ const Projects = () => {
           ))}
         </div>
 
-        <div className="text-center mt-12">
+        {/* <div className="text-center mt-12">
           <Button variant="outline" size="lg" className="hover-glow hover-scale transition-spring group">
             View All Projects
             <ArrowRight className="ml-2 h-5 w-5 group-hover:translate-x-1 transition-smooth" />
           </Button>
-        </div>
+        </div> */}
       </div>
 
       <ProjectModal 

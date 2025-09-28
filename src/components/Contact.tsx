@@ -10,19 +10,19 @@ const Contact = () => {
     {
       icon: Mail,
       label: 'Email',
-      value: 'hello@portfolio.com',
-      href: 'mailto:hello@portfolio.com',
+      value: 'Karthikvbamacros@gmail.com',
+      href: 'mailto:Karthikvbamacros@gmail.com',
     },
-    {
-      icon: Phone,
-      label: 'Phone',
-      value: '+1 (555) 123-4567',
-      href: 'tel:+15551234567',
-    },
+    // {
+    //   icon: Phone,
+    //   label: 'Phone',
+    //   value: '+1 (555) 123-4567',
+    //   href: 'tel:+15551234567',
+    // },
     {
       icon: MapPin,
       label: 'Location',
-      value: 'San Francisco, CA',
+      value: 'Bangalore, India',
       href: '#',
     },
   ];
@@ -41,56 +41,62 @@ const Contact = () => {
 
         <div className="grid lg:grid-cols-2 gap-12 max-w-6xl mx-auto">
           {/* Contact Form */}
-          <Card className="card-gradient animate-slide-in-left">
-            <CardHeader>
-              <CardTitle className="text-2xl text-foreground">Send a Message</CardTitle>
-            </CardHeader>
-            <CardContent className="space-y-6">
-              <div className="grid md:grid-cols-2 gap-4">
-                <div className="space-y-2">
-                  <Label htmlFor="name" className="text-foreground">Name</Label>
-                  <Input 
-                    id="name" 
-                    placeholder="Your name"
-                    className="bg-background/50 border-border"
-                  />
-                </div>
-                <div className="space-y-2">
-                  <Label htmlFor="email" className="text-foreground">Email</Label>
-                  <Input 
-                    id="email" 
-                    type="email" 
-                    placeholder="your.email@example.com"
-                    className="bg-background/50 border-border"
-                  />
-                </div>
-              </div>
-              
-              <div className="space-y-2">
-                <Label htmlFor="subject" className="text-foreground">Subject</Label>
-                <Input 
-                  id="subject" 
-                  placeholder="Project inquiry"
-                  className="bg-background/50 border-border"
-                />
-              </div>
-              
-              <div className="space-y-2">
-                <Label htmlFor="message" className="text-foreground">Message</Label>
-                <Textarea 
-                  id="message" 
-                  placeholder="Tell me about your project..."
-                  rows={6}
-                  className="bg-background/50 border-border resize-none"
-                />
-              </div>
-              
-              <Button className="w-full bg-gradient-hero hover:opacity-90 transition-smooth">
-                <Send className="mr-2 h-4 w-4" />
-                Send Message
-              </Button>
-            </CardContent>
-          </Card>
+           <Card className="card-gradient animate-slide-in-left">
+      <CardHeader>
+        <CardTitle className="text-2xl text-foreground">Send a Message</CardTitle>
+      </CardHeader>
+      
+      <CardContent className="space-y-6">
+        <div className="grid md:grid-cols-2 gap-4">
+          <div className="space-y-2">
+            <Label htmlFor="name" className="text-foreground">Name</Label>
+            <Input 
+              id="name" 
+              placeholder="Your name"
+              className="bg-background/50 border-border"
+            />
+          </div>
+          <div className="space-y-2">
+            <Label htmlFor="email" className="text-foreground">Email</Label>
+            <Input 
+              id="email" 
+              type="email" 
+              placeholder="your.email@example.com"
+              className="bg-background/50 border-border"
+            />
+          </div>
+        </div>
+        
+        <div className="space-y-2">
+          <Label htmlFor="subject" className="text-foreground">Subject</Label>
+          <Input 
+            id="subject" 
+            placeholder="Project inquiry"
+            className="bg-background/50 border-border"
+          />
+        </div>
+        
+        <div className="space-y-2">
+          <Label htmlFor="message" className="text-foreground">Message</Label>
+          <Textarea 
+            id="message" 
+            placeholder="Tell me about your project..."
+            rows={6}
+            className="bg-background/50 border-border resize-none"
+          />
+        </div>
+        
+        <a 
+          href="mailto:karthikb@example.com?subject=Project Inquiry&body=Hi Karthik,"
+          className="w-full"
+        >
+          <Button className="w-full bg-gradient-hero hover:opacity-90 transition-smooth">
+            <Send className="mr-2 h-4 w-4" />
+            Send Message
+          </Button>
+        </a>
+      </CardContent>
+    </Card>
 
           {/* Contact Info */}
           <div className="space-y-8 animate-slide-in-right">

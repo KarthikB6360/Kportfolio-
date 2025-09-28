@@ -7,46 +7,59 @@ const Experience = () => {
 
   const experiences = [
     {
-      title: 'Senior Full Stack Developer',
-      company: 'TechCorp Solutions',
-      location: 'San Francisco, CA',
-      period: '2022 - Present',
-      description: 'Leading development of scalable web applications using React, Node.js, and cloud technologies. Mentoring junior developers and architecting microservices solutions.',
+      title: 'FrontEnd Developer',
+      company: 'Koshys Group of Institution and Management Studies',
+      location: 'Bangalore, India',
+      period: 'Jan-Aug 2024',
+      description: 'An internship focused on developing and optimizing web applications, enhancing user interfaces, and collaborating with cross-functional teams to deliver high-quality software solutions.',
       achievements: [
         'Increased application performance by 40%',
-        'Led team of 6 developers',
-        'Implemented CI/CD pipeline reducing deployment time by 60%'
+        'The website traffic increased by 25% through SEO optimization',
+        'Implemented Theory concepts into practical applications'
       ],
-      technologies: ['React', 'Node.js', 'AWS', 'Docker', 'TypeScript'],
-      type: 'work'
+      technologies: ['React', 'JavaScript', 'CSS', 'HTML', 'Git'],
+      type: 'work Remote'
     },
     {
-      title: 'Full Stack Developer',
-      company: 'Digital Innovations Inc',
-      location: 'New York, NY',
-      period: '2020 - 2022',
-      description: 'Developed and maintained multiple client-facing applications with focus on user experience and performance optimization.',
+      title: 'AI and ML Intern',
+      company: 'LUEURTECH SOFTWARE SOLUTIONS PVT. LTD.',
+      location: 'Bangalore, India',
+      period: 'Jan 2024 - June 2024',
+      description: 'Developed machine learning models to solve real-world problems, collaborated with data scientists to analyze large datasets, and contributed to the deployment of AI solutions in production environments.',
       achievements: [
-        'Built 12+ production applications',
-        'Reduced load times by 35%',
-        'Implemented automated testing suite'
+        'Built and deployed 3 machine learning models',
+        'Developed Facial recognition system with 95% accuracy',
+        'Implemented data preprocessing techniques that improved model accuracy by 15%'
       ],
-      technologies: ['React', 'Python', 'PostgreSQL', 'Redis'],
-      type: 'work'
+      technologies: ['Python','ML','TensorFlow', 'Pandas', 'NumPy', 'Coloab',],
+      type: 'work onsite'
+    },{
+      title: 'Master of Computer Applications',
+      company: 'Cambridge Institute of Technology,India',
+      location: 'Bangalore, India',
+      period: '2024 - Present',
+      description: 'Pursuing a Master of Computer Applications with a focus on advanced software development, data science, and machine learning.',
+      achievements: [
+        'Won 2nd place in IT Tech Master',
+        'Working on Research paper on AI and ML',
+        'Member of the SSSSO Organization'
+      ],
+      technologies: ['Algorithms', 'Data Structures', 'Machine Learning', 'Distributed Systems','Cyber Security'],
+      type: 'Education'
     },
     {
-      title: 'Computer Science Degree',
-      company: 'Stanford University',
-      location: 'Stanford, CA',
-      period: '2016 - 2020',
-      description: 'Bachelor of Science in Computer Science with focus on software engineering and machine learning.',
+      title: 'Bachelore of Computer Applications',
+      company: 'Koshys Group of Institution and Management Studies',
+      location: 'Bangalore, India',
+      period: '2021 - 2024',
+      description: 'Completed a Bachelor of Computer Applications degree, gaining a solid foundation in computer science principles, programming languages, and software development methodologies.',
       achievements: [
-        'Graduated Magna Cum Laude',
-        'Dean\'s List for 6 semesters',
-        'Published research on distributed systems'
+        'Worked as Frontend Developer Intern at Koshys Group',
+        '2nd Topper in the college',
+        'Organized and participated in various tech fests and coding competitions'
       ],
-      technologies: ['Algorithms', 'Data Structures', 'Machine Learning', 'Distributed Systems'],
-      type: 'education'
+      technologies: ['c++', 'Java', 'Database Management', 'Web Development', 'Networking'],
+      type: 'Education'
     }
   ];
 
